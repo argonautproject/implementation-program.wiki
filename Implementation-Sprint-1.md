@@ -10,8 +10,11 @@ We'll focus on the basics, beginning with **two FHIR API calls** that every part
 
 **`GET /Patient/{id}/DocumentReference?class={}&created={}`** Search for available documents about a patient, given a unique patient id. Optional search parameters can filter results on:
 
- * `class` high-level category ([see below](#notes) for details)
+ * `class` high-level category ([see below](#details) for details)
  * `created` creation date
+
+#### Notes
+[Argonaut Document Access](http://argonautwiki.hl7.org/index.php?title=Argonaut_Document_Access) provides background on how the DocumentReference endpoint works — but note this guide is a work in progress, and our first sprint starts with just a subset of functionality.
 
 Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation efforts will use the [May 2015 DSTU2 Preview](http://hl7.org/fhir/2015May/index.html)**. We will not track the flurry of (mostly minor) changes leading up to the final publication of DSTU2, to avoid aiming at a moving target.
 
@@ -76,7 +79,7 @@ This security token will be in the form of an OAuth bearer token, and will be pr
  - [ ] A server has rejected any unauthorized requests by returning an HTTP `401 Unauthorized` response code.
 
 
-## <a name="notes"></a> Notes
+## <a name="details"></a> Details
 
 ### `DocumentReference.class`
 For the `DocumentReference` search API, each document should have a `class` providing a high-level categorization describing what kind of document it is — e.g. Clinical Summary, Discharge Summary, or Imaging Report.  When exposing C-CDA documents, this class code should be populated from document.code, meaning:
