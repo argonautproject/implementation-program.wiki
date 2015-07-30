@@ -37,11 +37,11 @@ Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation effo
 
 The first Argonaut sprint will focus on getting data services up and running even before a complete authorization flow is implemented. This way we can ensure that all participating servers have correctly exposed FHIR API endpoints before we lock those endpoints down with a full OAuth approval process.
 
-So for this first sprint, each server will publish its FHIR endpoint URL along with a security token that clients can include in an HTTP Authorization header with each API call:
+So for this first sprint, each server will publish its FHIR endpoint URL along with an access token that clients can include in an HTTP Authorization header with each API call:
 
     Authorization: Bearer {server-specific-token-here}
 
-This security token will be in the form of an OAuth bearer token, and will be presented just like an OAuth bearer token, but clients won't go through the OAuth dance to obtain it, and servers won't need to support the OAuth approval dance quite yet.
+This access token will be in the form of an OAuth bearer token, and will be presented just like an OAuth bearer token, but clients won't go through the OAuth dance to obtain it, and servers won't need to support the OAuth approval dance quite yet.
 
 **This is a first step** toward what we'll tackle in later sprints: a full-on OAuth 2.0 implementation. (Of course,  if you're looking to dive in early to Argonaut's [SMART on FHIR OAuth profile](http://fhir-docs.smarthealthit.org/argonaut-dev/authorization/), we'll be happy to provide support!)
 
