@@ -23,9 +23,9 @@ We'll focus on the basics, beginning with **two FHIR API calls** that every part
 
 **`GET /Patient/{id}`** Retrieve a patient's basic demographics and identifiers, given a unique patient id. Think of this as the "Hello world" of FHIR.  
 
-**`GET /Patient/{id}/DocumentReference?class={}&created={}`** Search for available documents about a patient, given a unique patient id. Optional search parameters can filter results on:
+**`GET /Patient/{id}/DocumentReference?type={}&created={}`** Search for available documents about a patient, given a unique patient id. Optional search parameters can filter results on:
 
- * `class` high-level category ([see below](#details) for details)
+ * `type` a code describing this document ([see below](#details) for details)
  * `created` creation date
 
 #### Notes
@@ -69,7 +69,7 @@ This access token will be in the form of an OAuth bearer token, and will be pres
 
  - [ ] A server has exposed valid FHIR Patient resources via `GET /Patient/{id}`. These resources should be valid according to the [DAF Patient profile](http://hl7.org/fhir/2015May/patient-daf.html), which includes extensions for race and ethnicity.
 
- - [ ] A server has exposed valid FHIR DocumentReference resources via `GET /Patient/{id}/DocumentReference`, supporting at least two search parameters ("class" and "created"). These resources include document content, either by:
+ - [ ] A server has exposed valid FHIR DocumentReference resources via `GET /Patient/{id}/DocumentReference`, supporting at least two search parameters ("type" and "created"). These resources include document content, either by:
    * `DocumentReference.content.data` (base64 encoded) or by
    * `DocumentReference.content.url` (with data appropriately exposed for retrieval via HTTP `GET`)
 
@@ -82,8 +82,8 @@ This access token will be in the form of an OAuth bearer token, and will be pres
 
 ## <a name="details"></a> Details
 
-### `DocumentReference.class`
-For the `DocumentReference` search API, each document should have a `class` providing a high-level categorization describing what kind of document it is — e.g. Clinical Summary, Discharge Summary, or Imaging Report.  When exposing C-CDA documents, this class code should be populated from document.code, meaning:
+### `DocumentReference.type`
+For the `DocumentReference` search API, each document should have a `type` explaining what kind of document it is — e.g. Clinical Summary, Discharge Summary, or Imaging Report.  When exposing C-CDA documents, this type code should be populated from the CDA document.code, meaning:
 
 |Document type | Code | System |
 |--------------|------|--------|
@@ -101,7 +101,7 @@ For the `DocumentReference` search API, each document should have a `class` prov
 
 This means that a client can search for summary notes via:
 
-    GET /Patient/{id}/DocumentReference?class=http://loinc.org|34133-9
+    GET /Patient/{id}/DocumentReference?type=http://loinc.org|34133-9
 
 ### `DocumentReference.format`
 
