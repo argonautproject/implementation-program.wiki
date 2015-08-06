@@ -28,7 +28,6 @@ Sprint 2 focuses on cross-patient demographics search, using a single FHIR API c
 **`GET /Patient?[parameters]`** Find patients based on a variety of demographic criteria.
 
 The following search parameters must be supported at a minimum:
-
  * `name`
  * `family`
  * `given`
@@ -73,14 +72,7 @@ This access token will be in the form of an OAuth bearer token, and will be pres
 
  - [ ] A server has exposed valid FHIR Patient resources via `GET /Patient/{id}`. These resources should be valid according to the [DAF Patient profile](http://hl7.org/fhir/2015May/patient-daf.html), which includes extensions for race and ethnicity.
 
- - [ ] A server has exposed a Patient search endpoint  via `GET /Patient?[parameters]`, supporting at least the following search parameters:
-
- * `name`
- * `family`
- * `given`
- * `identifier`
- * `gender`
- * `birthdate`
+ - [ ] A server has exposed a Patient search endpoint  via `GET /Patient?[parameters]`, supporting at least the following search parameters: `name`,  `family`,  `given`, `identifier`, `gender`, and `birthdate`
 
  - [ ] A server has ensured that every API request includes a valid Authorization token, supplied via:
 
