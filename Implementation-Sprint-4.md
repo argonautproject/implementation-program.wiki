@@ -15,6 +15,8 @@ For this sprint, we ask EHRs to focus on two resources:
 
 **`GET /Patient/{id}/MedicationStatement`** Retrieve any other medications, including patient-reported over-the-counter drugs, or drugs manage by an outside provider or system.
 
+In both cases, all drugs are coded with `RxNorm` (SCD, SBD, GPCK, BPCK, SCDG, SBDG, SCDF, or SBDF), per the [DAF profile](http://hl7-fhir.github.io/daf/medication-daf-dafmedication.html).
+
 #### Notes
 Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation efforts will use the [May 2015 DSTU2 Preview](http://hl7.org/fhir/2015May/index.html)**. We will not track the flurry of (mostly minor) changes leading up to the final publication of DSTU2, to avoid aiming at a moving target.
 
