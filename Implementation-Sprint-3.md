@@ -20,7 +20,7 @@ This sprint builds on our introduction to the SMART on FHIR OAuth 2.0 authorizat
 
 1. Standalone launch sequence only
 2. Public clients and confidential clients are both supported
-3. Access scopes include to: `launch/patient` and `patient/*.read`
+3. Access scopes include: `launch/patient` and `patient/*.read`
 4. A `patient` context parameter is returned to the app upon successful authorization
 5. No single-sign-on (OpenID Connect) is required
 
