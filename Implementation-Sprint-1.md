@@ -23,10 +23,20 @@ We'll focus on the basics, beginning with **two FHIR API calls** that every part
 
 **`GET /Patient/{id}`** Retrieve a patient's basic demographics and identifiers, given a unique patient id. Think of this as the "Hello world" of FHIR.  
 
-**`GET /Patient/{id}/DocumentReference?type={}&created={}`** Search for available documents about a patient, given a unique patient id. Optional search parameters can filter results on:
+Sprint 2 focuses on cross-patient demographics search, using a single FHIR API call:
 
- * `type` a code describing this document ([see below](#details) for details)
- * `created` creation date
+**`GET /Patient?[parameters]`** Find patients based on a variety of demographic criteria.
+
+The following search parameters must be supported at a minimum:
+
+ * `name`
+ * `family`
+ * `given`
+ * `identifier`
+ * `gender`
+ * `birthdate`
+
+For details, [see here](http://argonautwiki.hl7.org/index.php?title=Patient).
 
 #### Notes
 [Argonaut Document Access](http://argonautwiki.hl7.org/index.php?title=Argonaut_Document_Access) provides background on how the DocumentReference endpoint works — but note this guide is a work in progress, and our first sprint starts with just a subset of functionality.
