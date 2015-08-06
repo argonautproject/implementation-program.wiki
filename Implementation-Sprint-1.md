@@ -23,7 +23,7 @@ We'll focus on the basics, beginning with **two FHIR API calls** that every part
 
 **`GET /Patient/{id}`** Retrieve a patient's basic demographics and identifiers, given a unique patient id. Think of this as the "Hello world" of FHIR.  
 
-Sprint 2 focuses on cross-patient demographics search, using a single FHIR API call:
+And cross-patient demographics search, using a single FHIR API call:
 
 **`GET /Patient?[parameters]`** Find patients based on a variety of demographic criteria.
 
