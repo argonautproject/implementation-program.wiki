@@ -1,12 +1,14 @@
-# Problems, and App Integration
+# Problems, Allergies, and App Integration
 
-Argonaut Implementation Sprint 5 focuses on the scenario where a clinician launches a care management app from within the EHR. Building on Sprint 4's objectives, we add support for exposing a patient's problem list, as well as more advanced app/EHR integration using additional parameters in SMART's "EHR Launch Flow". 
+Argonaut Implementation Sprint 5 focuses on the scenario where a clinician launches a care management app from within the EHR. Building on Sprint 4's objectives, we add support for exposing a patient's problem list, and allergy list as well as more advanced app/EHR integration using additional parameters in SMART's "EHR Launch Flow". 
 
 ## Overview: FHIR API Calls
 
 For this sprint, EHRs should add support for:
 
 **`GET /Patient/{id}/Condition`** Retrieve any conditions (problems) on a patient's list, including current as well as resolved conditions, all coded in SNOMED CT per the [DAF profile](http://hl7-fhir.github.io/daf/condition-daf-dafcondition.html).
+
+**`GET /Patient/{id}/AllergyIntolerance`** Retrieve any allegies on a patient's list. Values are coded in NDF-RT (for drug class allergies), RxNorm (for drug ingredient allergies), UNII (for other substance allergies), or SNOMED CT (if all else fails).
 
 #### Notes
 Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation efforts will use the [May 2015 DSTU2 Preview](http://hl7.org/fhir/2015May/index.html)**. We will not track the flurry of (mostly minor) changes leading up to the final publication of DSTU2, to avoid aiming at a moving target.
