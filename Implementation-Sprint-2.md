@@ -6,7 +6,18 @@ Argonaut Implementation Sprint 2 focuses on a scenario where an end-user launche
 
 Sprint 2 focuses on cross-patient demographics search, using a single FHIR API call:
 
-**`GET /Patient?[parameters]`** Find patients based on a variety of demographic criteria. For details, [see here](http://argonautwiki.hl7.org/index.php?title=Patient)
+**`GET /Patient?[parameters]`** Find patients based on a variety of demographic criteria.
+
+The following search parameters must be supported at a minimum:
+
+ * name
+ * family
+ * given
+ * identifier
+ * gender
+ * birthdate
+
+For details, [see here](http://argonautwiki.hl7.org/index.php?title=Patient).
 
 #### Notes
 Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation efforts will use the [May 2015 DSTU2 Preview](http://hl7.org/fhir/2015May/index.html)**. We will not track the flurry of (mostly minor) changes leading up to the final publication of DSTU2, to avoid aiming at a moving target.
