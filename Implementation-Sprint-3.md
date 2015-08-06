@@ -12,6 +12,8 @@ Argonaut Implementation Sprint 3 focuses on the scenario where a user approves a
  * `created` creation date
 
 #### Notes
+[Argonaut Document Access](http://argonautwiki.hl7.org/index.php?title=Argonaut_Document_Access) provides background on how the DocumentReference endpoint works — but note this guide is a work in progress, and our first sprint starts with just a subset of functionality.
+
 Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation efforts will use the [May 2015 DSTU2 Preview](http://hl7.org/fhir/2015May/index.html)**. We will not track the flurry of (mostly minor) changes leading up to the final publication of DSTU2, to avoid aiming at a moving target.
 
 ## Overview: Authorization 
