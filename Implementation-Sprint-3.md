@@ -1,4 +1,4 @@
-# Share a patient's record
+# Share a patient's documents
 
 Argonaut Implementation Sprint 3 focuses on the scenario where a user approves an app with limited permissions, scoped down to a a single patient record. The app will have access to patient demographics and any "documents" available about that patient.
 
