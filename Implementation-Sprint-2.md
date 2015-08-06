@@ -13,7 +13,7 @@ The following search parameters must be supported at a minimum:
  * `name`
  * `family`
  * `given`
- * `identifier
+ * `identifier`
  * `gender`
  * `birthdate`
 
