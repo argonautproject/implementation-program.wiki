@@ -10,12 +10,12 @@ Sprint 2 focuses on cross-patient demographics search, using a single FHIR API c
 
 The following search parameters must be supported at a minimum:
 
- * name
- * family
- * given
- * identifier
- * gender
- * birthdate
+ * `name`
+ * `family`
+ * `given`
+ * `identifier
+ * `gender`
+ * `birthdate`
 
 For details, [see here](http://argonautwiki.hl7.org/index.php?title=Patient).
 
