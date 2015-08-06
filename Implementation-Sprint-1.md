@@ -39,7 +39,6 @@ The following search parameters must be supported at a minimum:
 For details, [see here](http://argonautwiki.hl7.org/index.php?title=Patient).
 
 #### Notes
-[Argonaut Document Access](http://argonautwiki.hl7.org/index.php?title=Argonaut_Document_Access) provides background on how the DocumentReference endpoint works — but note this guide is a work in progress, and our first sprint starts with just a subset of functionality.
 
 Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation efforts will use the [May 2015 DSTU2 Preview](http://hl7.org/fhir/2015May/index.html)**. We will not track the flurry of (mostly minor) changes leading up to the final publication of DSTU2, to avoid aiming at a moving target.
 
@@ -66,12 +65,7 @@ This access token will be in the form of an OAuth bearer token, and will be pres
 
  - [ ] A client has connected to a server and fetched patient demographics via `GET /Patient/{id}`.
 
- - [ ] A client has connected to a server and searched for available documents associated with a specified patient via `GET /Patient/{id}/DocumentReference`.
-
- - [ ] After retrieving a DocumentReference, a client has obtained the underlying document either by
-  
-   * Decoding the `DocumentReference.content.data` (base64 decode) or by
-   * Dereferencing the `DocumentReference.content.url` (HTTP GET). 
+ - [ ] A client has connected to a server and searched through available Patients via `GET /Patient?[parameters]`.
 
 ## Success Criteria for Servers
 
@@ -79,40 +73,17 @@ This access token will be in the form of an OAuth bearer token, and will be pres
 
  - [ ] A server has exposed valid FHIR Patient resources via `GET /Patient/{id}`. These resources should be valid according to the [DAF Patient profile](http://hl7.org/fhir/2015May/patient-daf.html), which includes extensions for race and ethnicity.
 
- - [ ] A server has exposed valid FHIR DocumentReference resources via `GET /Patient/{id}/DocumentReference`, supporting at least two search parameters ("type" and "created"). These resources include document content, either by:
-   * `DocumentReference.content.data` (base64 encoded) or by
-   * `DocumentReference.content.url` (with data appropriately exposed for retrieval via HTTP `GET`)
+ - [ ] A server has exposed a Patient search endpoint  via `GET /Patient?[parameters]`, supporting at least the following search parameters:
+
+ * `name`
+ * `family`
+ * `given`
+ * `identifier`
+ * `gender`
+ * `birthdate`
 
  - [ ] A server has ensured that every API request includes a valid Authorization token, supplied via:
 
     Authorization: Bearer {server-specific-token-here}
 
  - [ ] A server has rejected any unauthorized requests by returning an HTTP `401 Unauthorized` response code.
-
-
-## <a name="details"></a> Details
-
-### `DocumentReference.type`
-For the `DocumentReference` search API, each document should have a `type` explaining what kind of document it is — e.g. Clinical Summary, Discharge Summary, or Imaging Report.  When exposing C-CDA documents, this type code should be populated from the CDA document.code, meaning:
-
-|Document type | Code | System |
-|--------------|------|--------|
-|Care Plan | `56447-6`|`http://loinc.org`|
-|Consultation Note | `11488-4`|`http://loinc.org`|
-|Continuity of Care Document | `34133-9`|`http://loinc.org`|
-|Diagnostic Imaging Report | `18748-4`|`http://loinc.org`|
-|Discharge Summary Note | `18842-5`|`http://loinc.org`|
-|History and Physical | `34117-2`|`http://loinc.org`|
-|Operative Note | `11504-8`|`http://loinc.org`|
-|Procedure Note | `28570-0`|`http://loinc.org`|
-|Progress Note | `11506-3`|`http://loinc.org`|
-|Referral Note | `57133-1`|`http://loinc.org`|
-|Transfer Summary | `18761-7`|`http://loinc.org`|
-
-This means that a client can search for summary notes via:
-
-    GET /Patient/{id}/DocumentReference?type=http://loinc.org|34133-9
-
-### `DocumentReference.format`
-
-Each `DocumentReference` also defines a `format` value that can provide specific details about the format of the document — over and above the content's MIME type. The community is still figuring out best practices for `format` values, but a list of recommended codes is provided [here](http://hl7-fhir.github.io/valueset-formatcodes.html). At the very least, C-CDA documents should have a format value of `urn:hl7-org:sdwg:ccda-structuredBody:1.1`.
