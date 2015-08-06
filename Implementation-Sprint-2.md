@@ -29,5 +29,5 @@ This sprint introduces the SMART on FHIR OAuth 2.0 authorization process. SMART'
 1. Standalone launch sequence only
 2. Public clients and confidential clients are both supported
 3. Access scopes limited to: `user/*.read`
-4. No launch context is supplied
-5. No single-sign-on (OpenID Connect) required
+4. No launch context is returned to the app
+5. No single-sign-on (OpenID Connect) is required
