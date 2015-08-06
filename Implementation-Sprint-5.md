@@ -1,4 +1,4 @@
-# Problems, Allergies, and App Integration
+# Problems, Allergies, App Integration
 
 Argonaut Implementation Sprint 5 focuses on the scenario where a clinician launches a care management app from within the EHR. Building on Sprint 4's objectives, we add support for exposing a patient's problem list, and allergy list as well as more advanced app/EHR integration using additional parameters in SMART's "EHR Launch Flow". 
 
