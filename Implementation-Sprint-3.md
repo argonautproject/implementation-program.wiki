@@ -1,6 +1,6 @@
 # One Patient at a Time
 
-Argonaut Implementation Sprint 3 focuses on a "share my data" scenario where a user approves an app with limited permissions, scoped down to a a single patient record. The app will have access to patient demographics and any "documents" available about that patient.
+Argonaut Implementation Sprint 3 focuses on a "share a patient's record" scenario where a user approves an app with limited permissions, scoped down to a a single patient record. The app will have access to patient demographics and any "documents" available about that patient.
 
 ## Overview: FHIR API Calls
 
