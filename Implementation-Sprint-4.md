@@ -24,6 +24,10 @@ This sprint builds further support for the SMART on FHIR OAuth 2.0 authorization
 
 1. EHR launch sequence only
 2. Public clients and confidential clients are both supported
-3. Access scopes include: `launch` (to receive EHR context), `patient/*.read` (to ensure a patient-specific access token), and `openid profile` (to receive single-sign-on OIDC id token)
-4. A `patient` context parameter is returned to the app upon successful authorization
-5. OpenID Connect is supported
+3. Access scopes include:
+  * `launch` (to receive EHR context)
+  * `patient/*.read` (to ensure a patient-specific access token), and
+  * `openid profile` (to receive single-sign-on OIDC id token)
+4. Two context parameters are returned to the app upon successful authorization:
+  * `id_token` (OpenID Connect identity token)
+  * `patient` (indicates the patient currently open in the EHR)
