@@ -76,6 +76,8 @@ This access token will be in the form of an OAuth bearer token, and will be pres
 
  - [ ] A server has ensured that every API request includes a valid Authorization token, supplied via:
 
-    Authorization: Bearer {server-specific-token-here}
+
+          Authorization: Bearer {server-specific-token-here}
+
 
  - [ ] A server has rejected any unauthorized requests by returning an HTTP `401 Unauthorized` response code.
