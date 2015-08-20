@@ -2,6 +2,8 @@
 
 Argonaut Implementation Sprint 2 focuses on a scenario where an end-user launches an app from outside of the EHR, and the app gets access to search demographics for a population of patients. That is, the app obtains "user-level" authorization to search whatever patients the end-user is allowed to see.
 
+This sprint is the same as [Sprint 1](https://github.com/argonautproject/implementation-program/wiki/Implementation-Sprint-1) except that it adds OAuth for authorization.
+
 ## Overview: FHIR API Calls
 
 Sprint 2 focuses on cross-patient demographics search, using a single FHIR API call:
