@@ -78,5 +78,5 @@ Standing up a full OAuth 2.0 implementation requires getting a number of details
 
           Authorization: Bearer {non-expired-token-here}
 
- - [ ] A server has rejected any unauthorized requests by returning an HTTP `401 Unauthorized` response code.
+- [ ] A server has rejected any unauthorized requests by returning an HTTP `401 Unauthorized` response code.
 
