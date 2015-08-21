@@ -61,9 +61,9 @@ Standing up a full OAuth 2.0 implementation requires getting a number of details
 
  - [ ] A client developer has viewed the spreadsheet to obtain configuration details for all servers.
 
- - [ ] A client is has obtained a `client_id` (and `client_secret` if it's a confidential app) to talk to communicate with an authorization server
+ - [ ] A client has obtained a `client_id` (and `client_secret` if it's a confidential app) to communicate with an authorization server
 
- - [ ] A client developer has obtained a login credentials to sign into an authorization server
+ - [ ] A client developer has obtained login credentials to sign into an authorization server
 
  - [ ] A client has been configured with a server's FHIR base url, and using that URL has performed endpoint discovery via `GET /metadata`.
 
