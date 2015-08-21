@@ -26,11 +26,11 @@ Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation effo
 
 This sprint introduces the SMART on FHIR OAuth 2.0 authorization process. SMART's authorization specs define a number of advanced features, including the ability to pass context from the EHR to a contained app, and to authorize access to a single patient record at a time — but for this sprint, we support only the most basic functionality: delegating a user's rights to an app. In terms of SMART's [authorization guide](http://fhir-docs.smarthealthit.org/argonaut-dev/authorization/), we'll make the following assumptions:
 
-1. Standalone launch sequence only
-2. Public clients and confidential clients are both supported
-3. Access scopes are limited to: `user/*.read`, meaning that a client can read any data that the authorizing user is permitted to see.
-4. No launch context is returned to the app
-5. No single-sign-on (OpenID Connect) is required
+* Standalone launch sequence only
+* Public clients and confidential clients are both supported
+* Access scopes are limited to: `user/*.read`, meaning that a client can read any data that the authorizing user is permitted to see.
+* No launch context is returned to the app
+* No single-sign-on (OpenID Connect) is required
 
 To summarize the expected interactions in this flow, we'll see:
 
