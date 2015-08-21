@@ -32,6 +32,16 @@ This sprint introduces the SMART on FHIR OAuth 2.0 authorization process. SMART'
 4. No launch context is returned to the app
 5. No single-sign-on (OpenID Connect) is required
 
+To summarize the expected interactions in this flow, we'll see:
+
+1. Client is configured with a server's FHIR base URL
+2. Client uses that base URL to discover the server's `authorize` and `token` endpoints
+3. Client redirects a user's browser to the servers `authorize` endpoint, asking for the `user/*.read` scope
+4. Server authenticates the end-user and asks for approval (e.g. "do you want to give {app name} permission to see all of the data that you can see"?)
+5. On approval, server redirects the user's browser back to client with an authorization code
+6. Client obtains an access token via POST to the server's `token` endpoint (supplying the authorization code from step 5)
+7. Client uses the access token to issue FHIR API calls
+
 ### Notes on Authorization
 
 Standing up a full OAuth 2.0 implementation requires getting a number of details right. A number of us will be working on automated testing tools to help identify common problems, but here's a few items that server developers should look out for:
