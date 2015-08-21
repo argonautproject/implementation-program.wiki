@@ -37,7 +37,7 @@ To summarize the expected interactions in this flow, we'll see:
 1. Client is configured with a server's FHIR base URL
 2. Client uses that base URL to discover the server's `authorize` and `token` endpoints
 3. Client redirects a user's browser to the servers `authorize` endpoint, asking for the `user/*.read` scope
-4. Server authenticates the end-user and asks for approval (e.g. "do you want to give {app name} permission to see all of the data that you can see"?)
+4. Server authenticates the end-user and optionally, satisfies any desired security policies. For instance, this could include asking the user for approval (e.g. "do you want to give {app name} permission to see all of the data that you can see"?)
 5. On approval, server redirects the user's browser back to client with an authorization code
 6. Client obtains an access token via POST to the server's `token` endpoint (supplying the authorization code from step 5)
 7. Client uses the access token to issue FHIR API calls
