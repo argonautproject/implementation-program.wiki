@@ -42,6 +42,10 @@ To summarize the expected interactions in this flow, we'll see:
 6. Client obtains an access token via POST to the server's `token` endpoint (supplying the authorization code from step 5)
 7. Client uses the access token to issue FHIR API calls
 
+### Client quick-start
+
+If you want a very simple client that you can try out, we've prepared a [tiny example here](https://github.com/jmandel/argonaut-sprint-2-example-client).
+
 ### Notes on Authorization
 
 Standing up a full OAuth 2.0 implementation requires getting a number of details right. A number of us will be working on automated testing tools to help identify common problems, but here's a few items that server developers should look out for:
