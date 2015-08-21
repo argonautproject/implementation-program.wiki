@@ -1,7 +1,7 @@
 # Please sign up!
 If you're working on a server, please complete the ["servers" tab of the Sprint 2 Spreadsheet](https://docs.google.com/spreadsheets/d/129IVLMFhy3HsuifG1TmLNOR4qpVAPC6HZMtMY2rvvBI/edit#gid=0). This time around you'll need to share details about how a developer can obtain OAuth client credentials (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as user login credentials. You might consider simply sharing a set of fixed credentials in this spreadsheet, or else directing users to a web page where they can complete self-service registration. If absolutely necessary, you can ask developers to e-mail you directly.
 
-If you're working on a client, please complete the ["clients" tab of the Sprint 2 Spreadsheet](https://docs.google.com/spreadsheets/d/129IVLMFhy3HsuifG1TmLNOR4qpVAPC6HZMtMY2rvvBI/edit#gid=1751978861)
+If you're working on a client, please complete the ["clients" tab of the Sprint 2 Spreadsheet](https://docs.google.com/spreadsheets/d/129IVLMFhy3HsuifG1TmLNOR4qpVAPC6HZMtMY2rvvBI/edit#gid=1751978861).
 
 # Patient Demographics, Conformance, OAuth
 
