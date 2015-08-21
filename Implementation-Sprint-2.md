@@ -55,9 +55,6 @@ Standing up a full OAuth 2.0 implementation requires getting a number of details
  * Make sure to echo `state` back to clients in the post-authorization redirect
  * To ensure that web-based client apps work as expected please enable Cross-Origin Resource Sharing on your server. The "debugging" section of [this tutorial](http://fhir-docs.smarthealthit.org/argonaut-dev/tutorials/server-quick-start/) has some details on CORS configuration
 
-## Success Criteria for Servers
-
-
 ## Success Criteria for Clients
 
  - [ ] A client developer has published client details (see above) to the [spreadsheet](https://docs.google.com/spreadsheets/d/129IVLMFhy3HsuifG1TmLNOR4qpVAPC6HZMtMY2rvvBI/edit#gid=1751978861).
