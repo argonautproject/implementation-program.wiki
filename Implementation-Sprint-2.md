@@ -1,9 +1,9 @@
-     
+#Authorization with OAuth 2     
 
-#Sprint 2 Results
+##Sprint 2 Results
 This Sprint is currently underway from Aug 24 - Sep 8 2015.  A summary will be posted here after completion of the sprint.
 
-#Sprint 2 Instructions
+##Sprint 2 Instructions
 
 **Please sign up!**
 If you're working on a server, please complete the ["servers" tab of the Sprint 2 Spreadsheet](https://docs.google.com/spreadsheets/d/129IVLMFhy3HsuifG1TmLNOR4qpVAPC6HZMtMY2rvvBI/edit#gid=0). This time around you'll need to share details about how a developer can obtain OAuth client credentials (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as user login credentials. You might consider simply sharing a set of fixed credentials in this spreadsheet, or else directing users to a web page where they can complete self-service registration. If absolutely necessary, you can ask developers to e-mail you directly.
@@ -17,15 +17,15 @@ During this sprint more details need to be shared by servers regarding how a dev
 **PLEASE** share detailed descriptions of your testing steps and results in the Sprint 2 tracking sheet.  No descriptive detail is too small or trivial – google has plenty of server space!  Also, if you have negative results, please provide examples or screenshots where possible.  We have added a little structure to allow feedback by testing step.  We can add more in future sprints if desired.
 
 
-# Sprint 2 Script
+## Sprint 2 Script
 
-## Patient Demographics, Conformance, OAuth
+### Patient Demographics, Conformance, OAuth
 
 Argonaut Implementation Sprint 2 focuses on a scenario where an end-user launches an app from outside of the EHR, and the app gets access to search demographics for a population of patients. That is, the app obtains "user-level" authorization to search whatever patients the end-user is allowed to see.
 
 This sprint builds directly on [Sprint 1](https://github.com/argonautproject/implementation-program/wiki/Implementation-Sprint-1), adding a FHIR conformance statement and a basic OAuth 2 implementation for authorization.
 
-## Overview: FHIR API Calls
+### Overview: FHIR API Calls
 
 Sprint 2 builds on the demographics call from Sprint 1:
 
@@ -38,7 +38,7 @@ We also add support for a server-specific FHIR Conformance statement, which is a
 #### Notes
 Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation efforts will use the [May 2015 DSTU2 Preview](http://hl7.org/fhir/2015May/index.html)**. We will not track the flurry of (mostly minor) changes leading up to the final publication of DSTU2, to avoid aiming at a moving target.
 
-## Overview: Authorization 
+### Overview: Authorization 
 
 This sprint introduces the SMART on FHIR OAuth 2.0 authorization process. SMART's authorization specs define a number of advanced features, including the ability to pass context from the EHR to a contained app, and to authorize access to a single patient record at a time — but for this sprint, we support only the most basic functionality: delegating a user's rights to an app. In terms of SMART's [authorization guide](http://fhir-docs.smarthealthit.org/argonaut-dev/authorization/), we'll make the following assumptions:
 
@@ -58,7 +58,7 @@ To summarize the expected interactions in this flow, we'll see:
 6. Client obtains an access token via POST to the server's `token` endpoint (supplying the authorization code from step 5)
 7. Client uses the access token to issue FHIR API calls
 
-### Client quick-start
+#### Client quick-start
 
 If you want a very simple client that you can try out, we've prepared a [tiny example here](https://github.com/jmandel/argonaut-sprint-2-example-client).
 
@@ -71,7 +71,7 @@ Standing up a full OAuth 2.0 implementation requires getting a number of details
  * Make sure to echo `state` back to clients in the post-authorization redirect
  * To ensure that web-based client apps work as expected please enable Cross-Origin Resource Sharing on your server. The "debugging" section of [this tutorial](http://fhir-docs.smarthealthit.org/argonaut-dev/tutorials/server-quick-start/) has some details on CORS configuration
 
-## Success Criteria for Clients
+### Success Criteria for Clients
 
  - [ ] A client developer has published client details (see above) to the [spreadsheet](https://docs.google.com/spreadsheets/d/129IVLMFhy3HsuifG1TmLNOR4qpVAPC6HZMtMY2rvvBI/edit#gid=1751978861).
 
@@ -89,7 +89,7 @@ Standing up a full OAuth 2.0 implementation requires getting a number of details
 
  - [ ] A client can use that access token to search for Patient resources
 
-## Success Criteria for Servers
+### Success Criteria for Servers
 
  - [ ] A server developer has published server details (see above) to the [spreadsheet](https://docs.google.com/spreadsheets/d/129IVLMFhy3HsuifG1TmLNOR4qpVAPC6HZMtMY2rvvBI/edit#gid=0).
 
