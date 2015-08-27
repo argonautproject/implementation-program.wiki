@@ -89,12 +89,12 @@ This access token will be in the form of an OAuth bearer token, and will be pres
 
  - [ ] A server has rejected any unauthorized requests by returning an HTTP `401 Unauthorized` response code.
 
-### Sprint 1 Summary
+## Sprint 1 Summary
 
-####Sprint Results
+###Sprint Results
 * Tracked results are available on the [Sprint 1 tracking sheet] (https://docs.google.com/spreadsheets/d/10kczyW4cTStPm1CuRAZVNb9WSgbAAZVoG3DNZuj2uyo/edit#gid=0).  There were 18 servers and 18 clients signed up for the Sprint.  Testing results were reported by 4 clients against 13 servers.  Most testing was successful with a few minor issues reported.  However, as described below, reporting was fairly light and we request that all testers provide more detailed and descriptive reporting for future Sprints.
 
-####Sprint Process
+###Sprint Process
 * On the last call it was determined that the original proposal to search for documents as one of the API calls was not appropriate for Sprint 1 and should instead be replaced with a demographic search. Approved FHIR API Calls for Sprint 1 are: Call 1 = get a patient at a single ID. Call 2 = cross patient demographic search. The wiki was updated to reflect the change.
 
 * A recommendation was made for providing more detailed information on servers.  For example, it is helpful for organizations to understand whether the web end point is secured, or unsecured, or both, and for Sprint 2, whether organizations are using fixed or dynamic credentials. Sprint 2 will be simplified since there is only one ask/call; it introduces the OAuth specification and the expectation is that all servers will expose it and clients will just use that to connect. 
