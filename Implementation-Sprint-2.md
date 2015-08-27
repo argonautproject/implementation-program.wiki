@@ -1,9 +1,23 @@
-# Please sign up!
+#Sprint 2 Results
+This Sprint is currently underway from Aug 24 - Sep 8 2015.  A summary will be posted here after completion of the sprint.
+
+#Sprint 2 Instructions
+
+**Please sign up!**
 If you're working on a server, please complete the ["servers" tab of the Sprint 2 Spreadsheet](https://docs.google.com/spreadsheets/d/129IVLMFhy3HsuifG1TmLNOR4qpVAPC6HZMtMY2rvvBI/edit#gid=0). This time around you'll need to share details about how a developer can obtain OAuth client credentials (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as user login credentials. You might consider simply sharing a set of fixed credentials in this spreadsheet, or else directing users to a web page where they can complete self-service registration. If absolutely necessary, you can ask developers to e-mail you directly.
 
 If you're working on a client, please complete the ["clients" tab of the Sprint 2 Spreadsheet](https://docs.google.com/spreadsheets/d/129IVLMFhy3HsuifG1TmLNOR4qpVAPC6HZMtMY2rvvBI/edit#gid=1751978861).
 
-# Patient Demographics, Conformance, OAuth
+The call is to build on Sprint 1, exposing the same set of FHIR API with the addition of a FHIR Conformance Statement to help with the authorization process. The biggest change with Sprint 2 is instead of having a few ways to be authorized and talk to a server, the focus will be on one programmatically defined method using the basic OAuth 2 profile which allows a user to give read-only permission in an app. 
+
+During this sprint more details need to be shared by servers regarding how a developer can obtain OAuth client credentials.  Organizations are encouraged to share a set of fixed credentials (client_id for public apps, or a client_id and client_secret for confidential apps) in the spreadsheet, or direct participants to a web page where they can complete self-service registration. A step by step sequence and expected interactions are provided on the wiki. 
+
+**PLEASE** share detailed descriptions of your testing steps and results in the Sprint 2 tracking sheet.  No descriptive detail is too small or trivial – google has plenty of server space!  Also, if you have negative results, please provide examples or screenshots where possible.  We have added a little structure to allow feedback by testing step.  We can add more in future sprints if desired.
+
+
+# Sprint 2 Script
+
+## Patient Demographics, Conformance, OAuth
 
 Argonaut Implementation Sprint 2 focuses on a scenario where an end-user launches an app from outside of the EHR, and the app gets access to search demographics for a population of patients. That is, the app obtains "user-level" authorization to search whatever patients the end-user is allowed to see.
 
@@ -46,7 +60,7 @@ To summarize the expected interactions in this flow, we'll see:
 
 If you want a very simple client that you can try out, we've prepared a [tiny example here](https://github.com/jmandel/argonaut-sprint-2-example-client).
 
-### Notes on Authorization
+#### Notes on Authorization
 
 Standing up a full OAuth 2.0 implementation requires getting a number of details right. A number of us will be working on automated testing tools to help identify common problems, but here's a few items that server developers should look out for:
 
