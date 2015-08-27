@@ -1,5 +1,4 @@
 ***
-***
 
 # Patient search & read
 
