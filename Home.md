@@ -7,4 +7,4 @@
 | [[Sprint 3|Implementation-Sprint-3]]  | Sep 9th - Sep 22nd | Sept 22nd 1:30-3pm |
 | [[Sprint 4|Implementation-Sprint-4]]  | Sep 22nd - Oct 13th | Oct 13th 1:30-3pm |
 | [[Sprint 5|Implementation-Sprint-5]]  | Oct 13th - Oct 23rd | Oct 23rd 3:30-5pm |
-| [[Sprint 6|Implementation-Sprint-6]]  | Oct 23rd - Nov 6th | Nov 6th 3:30-5pm |
+| [[Sprint 6 (tbd)|Implementation-Sprint-6]]  | Oct 23rd - Nov 6th | Nov 6th 3:30-5pm |
