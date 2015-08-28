@@ -1,4 +1,4 @@
-Welcome to the Argonaut Project wiki!
+# Welcome to the Argonaut Project Wiki!
 
 | Sprint                                | Dates              | Meetings (all times America/New_York) |
 | ------------------------------------- | ------------------ |------------------------------------- |
