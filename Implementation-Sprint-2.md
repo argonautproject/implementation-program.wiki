@@ -83,7 +83,7 @@ Standing up a full OAuth 2.0 implementation requires getting a number of details
 
  - [ ] A client has been configured with a server's FHIR base url, and using that URL has performed endpoint discovery via `GET /metadata`.
 
- - [ ] After performing endpoint discovery, a client has initiated an authorization process with a server by redirecting to its `authorize` endpoint with all required parameters (including `scope=Patient/*.read`) and has completed the process by accessing the server's `token` endpoint.
+ - [ ] After performing endpoint discovery, a client has initiated an authorization process with a server by redirecting to its `authorize` endpoint with all required parameters (including `scope=user/*.read`) and has completed the process by accessing the server's `token` endpoint.
 
  - [ ] A client has obtained an access token at the successful completion of the authorization process
 
