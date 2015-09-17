@@ -2,6 +2,14 @@
 
 Argonaut Implementation Sprint 3 focuses on the scenario where a user approves an app with limited permissions, scoped down to a a single patient record. The app will have access to patient demographics and any "documents" available about that patient.
 
+
+##Sprint 2 Instructions
+
+**Please sign up!**
+If you're working on a server, please complete the ["servers" tab of the Sprint 3 Spreadsheet](https://docs.google.com/spreadsheets/d/1mJRn7jHeED5SN-ZRhOh3V61wXmIKfaskQUF9nbUSkvY/edit#gid=0). **This time around you'll need to update the `status` flag to indicate whether you've begun work (or completed work), so clients will know when to start testing.** You'll also share details about how a developer can obtain OAuth client credentials (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as user login credentials. You might consider simply sharing a set of fixed credentials in this spreadsheet, or else directing users to a web page where they can complete self-service registration. If absolutely necessary, you can ask developers to e-mail you directly.
+
+If you're working on a client, please complete the ["clients" tab of the Sprint 3 Spreadsheet](https://docs.google.com/spreadsheets/d/1mJRn7jHeED5SN-ZRhOh3V61wXmIKfaskQUF9nbUSkvY/edit#gid=1751978861). You'll also need to update the `status` flag to indicate whether you've begun work (or completed work).
+
 ## Overview: FHIR API Calls
 
 **`GET /Patient/{id}`** Retrieve a patient's basic demographics and identifiers, given a unique patient id.
