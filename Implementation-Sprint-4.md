@@ -9,6 +9,17 @@ FHIR provides a rich set of resource definitions for medication data. These incl
  * `MedicationStatement`, which expresses a high-level claim that a patient is (or is not) taking a specific drug, without further details about who prescribed it or how it was dispensed.
  * `MedicationOrder`, `MedicationDispense`, `MedicationAdministration`, which are more detailed, workflow-oriented resources describing exactly what was prescribed, how it was dispensed, and how it was administered to the patient.
 
+The following search parameters must be supported at a minimum:
+
+* `code`
+* `identifier` 
+* `medication`
+* `patient`
+* `status`
+* `effectivedate` (for for `MedicationStatement`)
+* `datewritten` (for `MedicationOrder`)
+* `prescriber` (for `MedicationOrder`)
+
 For this sprint, we ask EHRs to focus on two resources:
 
 **`GET /Patient/{id}/MedicationOrder`** or **`GET /MedicationOrder?patient={id}`** Retrieve any medications where the EHR directly manages a prescription.
@@ -24,7 +35,7 @@ All drugs are coded with `RxNorm` (SCD, SBD, GPCK, BPCK, SCDG, SBDG, SCDF, or SB
 
 ## Overview: Authorization 
 
-This sprint builds further support for the SMART on FHIR OAuth 2.0 authorization process, by layering on support for SMART's "EHR Launch Flow" and single-sign-on with OpenID Connect. With this flow, existing EHR session context is passed to an app at launch time. In terms of SMART's [authorization guide](http://fhir-docs.smarthealthit.org/argonaut-dev/authorization/), we'll make the following assumptions:
+This sprint builds further support for the SMART on FHIR OAuth 2.0 authorization process, by layering on support for SMART's "EHR Launch Flow" and single-sign-on with OpenID Connect. With this flow, existing EHR session context is passed to an app at launch time. In terms of SMART's [authorization guide](http://docs.smarthealthit.org/authorization/), we'll make the following assumptions:
 
 1. EHR launch sequence only
 2. Public clients and confidential clients are both supported
