@@ -7,14 +7,15 @@ Argonaut Implementation Sprint 4 focuses on the scenario where a clinician launc
 FHIR provides a rich set of resource definitions for medication data. These include:
 
  * `MedicationStatement`, which expresses a high-level claim that a patient is (or is not) taking a specific drug, without further details about who prescribed it or how it was dispensed.
- * `MedicationPrescription`, `MedicationDispense`, `MedicationAdministration`, which are more detailed, workflow-oriented resources describing exactly what was prescribed, how it was dispensed, and how it was administered to the patient.
+ * `MedicationOrder`, `MedicationDispense`, `MedicationAdministration`, which are more detailed, workflow-oriented resources describing exactly what was prescribed, how it was dispensed, and how it was administered to the patient.
 
 For this sprint, we ask EHRs to focus on two resources:
 
-**`GET /Patient/{id}/MedicationPrescription`** Retrieve any medications where the EHR directly manages a prescription.
+**`GET /Patient/{id}/MedicationOrder`** Retrieve any medications where the EHR directly manages a prescription.
 
 **`GET /Patient/{id}/MedicationStatement`** Retrieve any other medications, including patient-reported over-the-counter drugs, or drugs manage by an outside provider or system.
 
+**`GET /MedicationStatement?patient={id}`** Retrieve any other medications, including patient-reported over-the-counter drugs, or drugs manage by an outside provider or system.
 
 #### Notes
 An EHR should expose current as well as past prescriptions and medication statements, for a complete record.
