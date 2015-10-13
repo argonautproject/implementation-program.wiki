@@ -23,7 +23,7 @@ If you're working on a client, please complete the ["clients" tab of the Sprint 
 #### Notes
 [Argonaut Document Access](http://argonautwiki.hl7.org/index.php?title=Argonaut_Document_Access) provides background on how the DocumentReference endpoint works — but note this guide is a work in progress, and our first sprint starts with just a subset of functionality.
 
-**Argonaut Implementation now uses FHIR DSTU2**.
+**The Argonaut Implementation Program now uses FHIR DSTU2**.
 
 ## Overview: Authorization 
 
