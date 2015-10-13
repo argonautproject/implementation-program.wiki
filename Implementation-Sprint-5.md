@@ -11,7 +11,7 @@ For this sprint, EHRs should add support for:
 **`GET /Patient/{id}/AllergyIntolerance`** Retrieve any allegies on a patient's list. Values are coded in NDF-RT (for drug class allergies), RxNorm (for drug ingredient allergies), UNII (for other substance allergies), or SNOMED CT (if all else fails).
 
 #### Notes
-Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation efforts will use the [May 2015 DSTU2 Preview](http://hl7.org/fhir/2015May/index.html)**. We will not track the flurry of (mostly minor) changes leading up to the final publication of DSTU2, to avoid aiming at a moving target.
+**The Argonaut Implementation Program now uses FHIR DSTU2**.
 
 ## Overview: Authorization 
 
