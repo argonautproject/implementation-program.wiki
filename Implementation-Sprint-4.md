@@ -11,11 +11,9 @@ FHIR provides a rich set of resource definitions for medication data. These incl
 
 For this sprint, we ask EHRs to focus on two resources:
 
-**`GET /Patient/{id}/MedicationOrder`** Retrieve any medications where the EHR directly manages a prescription.
+**`GET /Patient/{id}/MedicationOrder`** or **`GET /MedicationOrder?patient={id}`** Retrieve any medications where the EHR directly manages a prescription.
 
-**`GET /Patient/{id}/MedicationStatement`** Retrieve any other medications, including patient-reported over-the-counter drugs, or drugs manage by an outside provider or system.
-
-**`GET /MedicationStatement?patient={id}`** Retrieve any other medications, including patient-reported over-the-counter drugs, or drugs manage by an outside provider or system.
+**`GET /Patient/{id}/MedicationStatement`** or **`GET /MedicationStatement?patient={id}`**  Retrieve any other medications, including patient-reported over-the-counter drugs, or drugs manage by an outside provider or system.
 
 #### Notes
 An EHR should expose current as well as past prescriptions and medication statements, for a complete record.
