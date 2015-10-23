@@ -29,7 +29,7 @@ For this sprint, we ask EHRs to focus on two resources:
 #### Notes
 An EHR should expose current as well as past prescriptions and medication statements, for a complete record.
 
-All drugs are coded with `RxNorm` (SCD, SBD, GPCK, BPCK, SCDG, SBDG, SCDF, or SBDF), per the [DAF profile](http://hl7-fhir.github.io/daf/medication-daf-dafmedication.html).
+All drugs are coded with `RxNorm` (SCD, SBD, GPCK, BPCK, SCDG, SBDG, SCDF, or SBDF), per the [DAF profile](https://www.hl7.org/fhir/daf/daf-medication.html).
 
 **The Argonaut Implementation Program now uses FHIR DSTU2**.
 
