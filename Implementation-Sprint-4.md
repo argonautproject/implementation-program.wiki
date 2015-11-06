@@ -1,6 +1,6 @@
-# Medications and Single Sign-on
+# Medications and EHR Launch with context
 
-Argonaut Implementation Sprint 4 focuses on the scenario where a clinician launches a medication list app from within the EHR. The app is given EHR context using SMART's "EHR Launch Flow", meaning that it knows who the end-user is (single-sign-on via OpenID Connect) as well as the currently-open patient record. On successful launch, the app is authorized to view a set of patient-specific medication-related data.
+Argonaut Implementation Sprint 4 focuses on the scenario where a clinician launches a medication list app from within the EHR. The app is given EHR context using SMART's "EHR Launch Flow", meaning that it knows the currently-open patient record (as well as the current user -- but we'll tackle that in Sprint 5). On successful launch, the app is authorized to view a set of patient-specific medication-related data.
 
 ##Sprint 4 Instructions
 
@@ -43,14 +43,12 @@ All drugs are coded with `RxNorm` (SCD, SBD, GPCK, BPCK, SCDG, SBDG, SCDF, or SB
 
 ## Overview: Authorization 
 
-This sprint builds further support for the SMART on FHIR OAuth 2.0 authorization process, by layering on support for SMART's "EHR Launch Flow" and single-sign-on with OpenID Connect. With this flow, existing EHR session context is passed to an app at launch time. In terms of SMART's [authorization guide](http://docs.smarthealthit.org/authorization/), we'll make the following assumptions:
+This sprint builds further support for the SMART on FHIR OAuth 2.0 authorization process, by layering on support for SMART's "EHR Launch Flow". With this flow, existing EHR session context is passed to an app at launch time. In terms of SMART's [authorization guide](http://docs.smarthealthit.org/authorization/), we'll make the following assumptions:
 
 1. EHR launch sequence only
 2. Public clients and confidential clients are both supported
 3. Access scopes include:
   * `launch` (to receive EHR context)
   * `patient/*.read` (to ensure a patient-specific access token), and
-  * `openid profile` (to receive single-sign-on OIDC id token)
-4. Two context parameters are returned to the app upon successful authorization:
-  * `id_token` (OpenID Connect identity token)
+4. One context parameters are returned to the app upon successful authorization:
   * `patient` (indicates the patient currently open in the EHR)
