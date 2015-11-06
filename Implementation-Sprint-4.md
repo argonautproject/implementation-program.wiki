@@ -2,15 +2,13 @@
 
 Argonaut Implementation Sprint 4 focuses on the scenario where a clinician launches a medication list app from within the EHR. The app is given EHR context using SMART's "EHR Launch Flow", meaning that it knows who the end-user is (single-sign-on via OpenID Connect) as well as the currently-open patient record. On successful launch, the app is authorized to view a set of patient-specific medication-related data.
 
-
-
-##Sprint 3 Instructions
+##Sprint 4 Instructions
 
 **Please sign up!**
 
-If you're working on a server, please complete the ["servers" tab of the Sprint 3 Spreadsheet](https://docs.google.com/spreadsheets/d/1Ef6ESWXoAvSgnH29Clv0hkvhiHFWCIXGFmUgWCsSpWs/edit#gid=0). **This time around you'll need to update the `status` flag to indicate whether you've begun work (or completed work), so clients will know when to start testing.** You'll also share details about how a developer can obtain OAuth client credentials (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as user login credentials. You might consider simply sharing a set of fixed credentials in this spreadsheet, or else directing users to a web page where they can complete self-service registration. If absolutely necessary, you can ask developers to e-mail you directly.
+If you're working on a server, please complete the ["servers" tab of the Sprint 4 Spreadsheet](https://docs.google.com/spreadsheets/d/1Ef6ESWXoAvSgnH29Clv0hkvhiHFWCIXGFmUgWCsSpWs/edit#gid=0). **This time around you'll need to update the `status` flag to indicate whether you've begun work (or completed work), so clients will know when to start testing.** You'll also share details about how a developer can obtain OAuth client credentials (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as user login credentials. You might consider simply sharing a set of fixed credentials in this spreadsheet, or else directing users to a web page where they can complete self-service registration. If absolutely necessary, you can ask developers to e-mail you directly.
 
-If you're working on a client, please complete the ["clients" tab of the Sprint 3 Spreadsheet](https://docs.google.com/spreadsheets/d/1Ef6ESWXoAvSgnH29Clv0hkvhiHFWCIXGFmUgWCsSpWs/edit#gid=1751978861). You'll also need to update the `status` flag to indicate whether you've begun work (or completed work).
+If you're working on a client, please complete the ["clients" tab of the Sprint 4 Spreadsheet](https://docs.google.com/spreadsheets/d/1Ef6ESWXoAvSgnH29Clv0hkvhiHFWCIXGFmUgWCsSpWs/edit#gid=1751978861). You'll also need to update the `status` flag to indicate whether you've begun work (or completed work).
 
 ## Overview: FHIR API Calls
 
