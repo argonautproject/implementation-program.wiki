@@ -6,9 +6,9 @@ Argonaut Implementation Sprint 5 focuses on the scenario where a clinician launc
 
 For this sprint, EHRs should add support for:
 
-**`GET /Patient/{id}/Condition`** Retrieve any conditions (problems) on a patient's list, including current as well as resolved conditions, all coded in SNOMED CT per the [DAF profile](http://hl7-fhir.github.io/daf/condition-daf-dafcondition.html).
+**`GET /Patient/{id}/Condition`** or **`GET /Condition?patient={id}`** Retrieve any conditions (problems) on a patient's list, including current as well as resolved conditions, all coded in SNOMED CT per the [DAF profile](http://hl7-fhir.github.io/daf/condition-daf-dafcondition.html).
 
-**`GET /Patient/{id}/AllergyIntolerance`** Retrieve any allegies on a patient's list. Values are coded in NDF-RT (for drug class allergies), RxNorm (for drug ingredient allergies), UNII (for other substance allergies), or SNOMED CT (if all else fails).
+**`GET /Patient/{id}/AllergyIntolerance`** or **`GET /AllergyIntolerance?patient={id}`** Retrieve any allegies on a patient's list. Values are coded in NDF-RT (for drug class allergies), RxNorm (for drug ingredient allergies), UNII (for other substance allergies), or SNOMED CT (if all else fails).
 
 #### Notes
 **The Argonaut Implementation Program now uses FHIR DSTU2**.
