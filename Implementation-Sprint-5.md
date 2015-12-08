@@ -24,10 +24,10 @@ In terms of SMART's [authorization guide](http://fhir-docs.smarthealthit.org/arg
 1. EHR launch sequence only
 2. Public clients and confidential clients are both supported
 3. Access scopes include:
-  * `launch` (to receive EHR context)
+  * `launch/patient` (to receive EHR patient context)
   * `patient/*.read` (to ensure a patient-specific access token), and
   * `openid profile` (to receive single-sign-on OIDC id token)
-4. Two context parameters are returned to the app upon successful authorization:
+4. The followinng context parameters are returned to the app upon successful authorization:
   * `id_token` (OpenID Connect identity token)
   * `patient` (indicates the patient currently open in the EHR)
   * `need_patient_banner` (indicates whether the app should display a banner showing patient demographics)
