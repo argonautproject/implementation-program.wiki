@@ -18,7 +18,7 @@ For this sprint, EHRs should add support for:
 
 **`GET /Patient/{id}/Observation`** or **`GET /Observation?patient={id}`** Retrieve any Observations about a given Patient. 
 
-Our focus for Sprint 6 is on quantitative lab observations. Other kinds of Diagnostic Reports and Observations may be ignored. As an initial step, we will be focusing on final reports for Comprehensive metabolic panel and Full Blood Count. 
+Our focus for Sprint 6 is on quantitative lab observations. Other kinds of Diagnostic Reports and Observations may be ignored. As an initial step, we will be focusing on final reports for Comprehensive metabolic panel and Complete Blood Count. 
 
 ### Content Expectations
 
@@ -38,10 +38,12 @@ Observations: Observations with a code, a value, and units, as specified below. 
 ### Comprehensive Metabolic Panel
 
 DiagnosticReport Details:
+
 * DiagnosticReport Category: code CH in code system http://hl7.org/fhir/v2/0074
 * DiagnosticReport Code: code 24323-8 in code system http://loinc.org 
 
-Observation Details
+Observation Details:
+
 All observations have category: code laboratory in code system http://hl7.org/fhir/observation-category, and then LOINC code system = http://loinc.org ) code/units taken from the list below:
 * Sodium: code 2951-2, mmol/L 
 * Potassium: 2823-3, mmol/L 
@@ -58,12 +60,30 @@ All observations have category: code laboratory in code system http://hl7.org/fh
 * Alanine aminotransferase : 1742-6, U/L 
 * Aspartate aminotransferase : 1920-8, U/L 
 
+### Complete Blood Count
 
+DiagnosticReport Details:
 
-Note that systems can publish additional Diagnostic Reports, and the Comprehensive Metabolic Panel and Full Blood Count reports may contain other observations, but for the observations listed below, the correct codes, categories, and units must be used
+* DiagnosticReport Category: code HM in code system http://hl7.org/fhir/v2/0074
+* DiagnosticReport Code: code 58410-2 in code system http://loinc.org 
 
-Between them, 
-**TODO**: specify a set of LOINC codes and units for frequent lab tests.
+Observation Details:
+
+All observations have category: code laboratory in code system http://hl7.org/fhir/observation-category, and then LOINC code system = http://loinc.org ) code/units taken from the list below:
+* Leukocytes: 6690-2, 10*3/uL 
+* Erythrocytes: 789-8, 10*6/uL 
+* Hemoglobin: 718-7, g/dL 
+* Hematocrit: 4544-3, % 
+* Erythrocyte mean corpuscular volume: 787-2, fL 
+* Erythrocyte mean corpuscular hemoglobin: 785-6, pg 
+* Erythrocyte mean corpuscular hemoglobin concentration: 786-4, g/dL 
+* Erythrocyte distribution width: 21000-5, fL 
+* Erythrocyte distribution width: 788-0, % 
+* Platelets: 777-3, 10*3/uL 
+* Platelet distribution width: 32207-3, fL 
+* Platelet mean volume: 32623-1, fL 
+
+Note that systems can publish additional Diagnostic Reports, and the Comprehensive Metabolic Panel and Complete Blood Count reports may contain other observations, but for the observations listed above, the correct codes, categories, and units must be used
 
 #### Notes
 **The Argonaut Implementation Program now uses FHIR DSTU2**.
