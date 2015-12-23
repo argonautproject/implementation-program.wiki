@@ -14,7 +14,56 @@ If you're working on a client, please complete the ["clients" tab of the Sprints
 
 For this sprint, EHRs should add support for:
 
-**`GET /Patient/{id}/Observation`** or **`GET /Observation?patient={id}`** Retrieve any Observations about a given Patient. Our focus for Sprint 6 is on quantitative lab observations. **TODO**: specify a set of LOINC codes and units for frequent lab tests.
+**`GET /Patient/{id}/DiagnosticReport`** or **`GET /DiagnosticReport?patient={id}`** Retrieve any Laboratory Diagnostic Reports about a given patient
+
+**`GET /Patient/{id}/Observation`** or **`GET /Observation?patient={id}`** Retrieve any Observations about a given Patient. 
+
+Our focus for Sprint 6 is on quantitative lab observations. Other kinds of Diagnostic Reports and Observations may be ignored. As an initial step, we will be focusing on final reports for Comprehensive metabolic panel and Full Blood Count. 
+
+### Content Expectations
+
+DiagnosticReports: A diagnostic report with both a code and a category. See below for codes. Other rules:
+* Diagnostic Reports must have status, category, code, subject, effective[x], issued, performer, and at least one result 
+* DiagnosticReports should have an identifier and a presentedForm and a text narrative. 
+* DiagnosticReports may have an encounter, specimen, conclusion, codedDiagnosis, and perhaps images (though these are out of the initial scope)
+* The elements extension and modifierExtension should not be used
+* todo: DAF requires "request" (a DiagnosticOrder reference), but I don't think we want that part?
+
+Observations: Observations with a code, a value, and units, as specified below. Other rules:
+* Observations must have status, category, code, subject, and either value[x] or dataAbsentReason 
+* Observations should have effective[x], and referenceRange
+* Observations may have identifier, encounter, issued, performer, comments, bodySite, method, device
+* The elements extension, modifierExtension, component, and related should not be used
+
+### Comprehensive Metabolic Panel
+
+DiagnosticReport Details:
+* DiagnosticReport Category: code CH in code system http://hl7.org/fhir/v2/0074
+* DiagnosticReport Code: code 24323-8 in code system http://loinc.org 
+
+Observation Details
+All observations have category: code laboratory in code system http://hl7.org/fhir/observation-category, and then LOINC code system = http://loinc.org ) code/units taken from the list below:
+* Sodium: code 2951-2, mmol/L 
+* Potassium: 2823-3, mmol/L 
+* Chloride: 2075-0, mmol/L 
+* Carbon dioxide, total : 2028-9, mmol/L 
+* Urea nitrogen : 3094-0, mg/dL 
+* Creatinine : 2160-0, mg/dL 
+* Glucose : 2345-7, mg/dL 
+* Calcium : 17861-6, mg/dL 
+* Protein : 2885-2, g/dL 
+* Albumin : 1751-7, g/dL 
+* Total Bilirubin : 1975-2, mg/dL 
+* Alkaline phosphatase : 6768-6, U/L 
+* Alanine aminotransferase : 1742-6, U/L 
+* Aspartate aminotransferase : 1920-8, U/L 
+
+
+
+Note that systems can publish additional Diagnostic Reports, and the Comprehensive Metabolic Panel and Full Blood Count reports may contain other observations, but for the observations listed below, the correct codes, categories, and units must be used
+
+Between them, 
+**TODO**: specify a set of LOINC codes and units for frequent lab tests.
 
 #### Notes
 **The Argonaut Implementation Program now uses FHIR DSTU2**.
