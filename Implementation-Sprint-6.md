@@ -82,8 +82,8 @@ Our focus for Sprint 6 is on quantitative lab observations. Other kinds of Diagn
 | Albumin | `1751-7` | `g/dL`  |
 | Total Bilirubin | `1975-2` | `mg/dL`  |
 | Alkaline phosphatase | `6768-6` | `U/L`  |
-| Alanine aminotransferase | `1742-6` | `mmol/L`  |
-| Aspartate aminotransferase | `1920-8` | `mmol/L`  |
+| Alanine aminotransferase | `1742-6` | `U/L`  |
+| Aspartate aminotransferase | `1920-8` | `U/L`  |
 
 ### Complete Blood Count
 
