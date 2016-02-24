@@ -39,17 +39,24 @@ All vital sign Observations must include the following `category`:
 | Respiratory Rate | `9279-1` |`/min` | |
 | Heart rate | `8867-4` | `/min` | |
 | Oxygen saturation | `59408-5` | `%` | [LOINC has deprecated](http://s.details.loinc.org/LOINC/2710-2.html) the previous term (`2710-2`) |
-| Body temperature | `8310-5` | `Cel`, `[degF]` | |
-| Body height | `8302-2` | `cm`, `m`, `[in_us]`, `[in_i]` | |
-| Body length | `8306-3` | `cm`, `m`, `[in_us]`, `[in_i]` | Like height, but lying down|
-| Head circumference | `8287-5` | `cm`, `m`, `[in_us]`, `[in_i]` | |
-| Body weight | `3141-9` | `g`, `kg`, `[lb_av]`, `[oz_av]`| |
+| Body temperature | `8310-5` | `Cel` | |
+| Body height | `8302-2` | `cm` | |
+| Body length | `8306-3` | `cm` | Like height, but lying down|
+| Head circumference | `8287-5` | `cm`| |
+| Body weight | `3141-9` | `g`, `kg`| |
 | Body mass index | `39156-5` | `kg/m2` | |
 | Body surface area | `3140-1` | `m2` | |
 | Blood pressure systolic and diastolic | `55284-4` | — | This is a grouping structure. It has no `value` but contains two `component`s (systolic + diastolic). |
 | Systolic blood pressure | `8478-0` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
 | Diastolic blood pressure | `8462-4` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
 | Mean blood pressure | `8478-0` | `mm[Hg]` | (Infrequently used. Discussion question: when populated, should this be a standalone observation rather than a `component` of a parent blood pressure? Josh thinks so.) |
+
+
+## Open Questions
+
+1. Can we agree to restrict to metric units, one unit per LOINC?
+2. Where should mean BP be populated, if anywhere?
+
 
 ### Example of a blood pressure
 
