@@ -20,7 +20,7 @@ Our focus for Sprint 6 is on vital signs, which can be identified with codes in 
 
 ### Vital Sign Observations
 
-All vital sign `Observation`s must include the following `category`:
+All vital sign Observations must include the following `category`:
 
 ```
 "category": {
@@ -31,7 +31,7 @@ All vital sign `Observation`s must include the following `category`:
 }
 ```
 
-... and must have `code`s (from `http://loinc.org`) and units according to the following table:
+... and must have a `code` (from `http://loinc.org`) and `valueQuantity.unit` (from `http://unitsofmeasure.org`) according to the following table:
 
 | Vital | LOINC Code &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Units | Notes |
 |------|------------|-------|-------|
