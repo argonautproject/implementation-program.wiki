@@ -46,11 +46,10 @@ All vital sign Observations must include the following `category`:
 | Body weight | `3141-9` | `g`, `kg`, `[lb_av]`, `[oz_av]`| |
 | Body mass index | `39156-5` | `kg/m2` | |
 | Body surface area | `3140-1` | `m2` | |
-| Blood pressure systolic and diastolic | `55284-4` | — | This is a grouping structure. It has no `value` but contains two `component`s. |
+| Blood pressure systolic and diastolic | `55284-4` | — | This is a grouping structure. It has no `value` but contains two `component`s (systolic + diastolic). |
 | Systolic blood pressure | `8478-0` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
 | Diastolic blood pressure | `8462-4` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
-| Mean blood pressure | `8478-0` | `mm[Hg]` | |
-
+| Mean blood pressure | `8478-0` | `mm[Hg]` | (Infrequently used. Discussion question: when populated, should this be a standalone observation rather than a `component` of a parent blood pressure? Josh thinks so.) |
 
 ### Example of a blood pressure
 
