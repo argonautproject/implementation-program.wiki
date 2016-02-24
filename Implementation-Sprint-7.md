@@ -35,7 +35,7 @@ All vital sign `Observation`s must include the following `category`:
 
 | Vital | LOINC Code &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Units | Notes |
 |------|------------|-------|-------|
-| Vital Signs | `8716-3` | N/A | This is the top-level grouping structure for a set of vital signs.  It has no `value`; instead, it just include `related` links (with `type`=`has-member`) to the Observations in this set (e.g. respiratory rate, heart rate, BP)|
+| Vital Signs | `8716-3` | — | This is the top-level grouping structure for a set of vital signs.  It has no `value`; instead, it just include `related` links (with `type`=`has-member`) to the Observations in this set (e.g. respiratory rate, heart rate, BP)|
 | Respiratory Rate | `9279-1` |`/min` | |
 | Heart rate | `8867-4` | `/min` | |
 | Oxygen saturation | `59408-5` | `%` | [LOINC has deprecated](http://s.details.loinc.org/LOINC/2710-2.html) the previous term (`2710-2) |
@@ -46,7 +46,7 @@ All vital sign `Observation`s must include the following `category`:
 | Body weight | `3141-9` | `g`, `kg`, `[lb_av]`, `[oz_av]`| |
 | Body mass index | `39156-5` | `kg/m2` | |
 | Body surface area | `3140-1` | `m2` | |
-| Blood pressure systolic and diastolic | `55284-4` | N/A | This is a grouping structure. It has no `value` but contains two `component`s. |
+| Blood pressure systolic and diastolic | `55284-4` | — | This is a grouping structure. It has no `value` but contains two `component`s. |
 | Systolic blood pressure | `8478-0` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
 | Diastolic blood pressure | `8462-4` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
 | Mean blood pressure | `8478-0` | `mm[Hg]` | |
