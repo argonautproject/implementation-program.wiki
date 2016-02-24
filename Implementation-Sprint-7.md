@@ -38,7 +38,7 @@ All vital sign Observations must include the following `category`:
 | Vital Signs | `8716-3` | — | This is the top-level grouping structure for a set of vital signs.  It has no `value`; instead, it just includes `related` links (with `type`=`has-member`) to the Observations in this set (e.g. respiratory rate, heart rate, BP)|
 | Respiratory Rate | `9279-1` |`/min` | |
 | Heart rate | `8867-4` | `/min` | |
-| Oxygen saturation | `59408-5` | `%` | [LOINC has deprecated](http://s.details.loinc.org/LOINC/2710-2.html) the previous term (`2710-2) |
+| Oxygen saturation | `59408-5` | `%` | [LOINC has deprecated](http://s.details.loinc.org/LOINC/2710-2.html) the previous term (`2710-2`) |
 | Body temperature | `8310-5` | `Cel`, `[degF]` | |
 | Body height | `8302-2` | `cm`, `m`, `[in_us]`, `[in_i]` | |
 | Body length | `8306-3` | `cm`, `m`, `[in_us]`, `[in_i]` | Like height, but lying down|
