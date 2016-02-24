@@ -47,6 +47,6 @@ All vital sign `Observation`s must include the following `category`:
 | Body mass index | `39156-5` | `kg/m2` | |
 | Body surface area | `3140-1` | `m2` | |
 | Blood pressure systolic and diastolic | `55284-4` | `mm[Hg]` | This is a grouping structure. It has no `value` but contains two `component`s. |
-| Systolic blood pressure | `8478-0` | `mm[Hg]` | This lives in Observation.component |
-| Diastolic blood pressure | `8462-4` | `mm[Hg]` | This lives in Observation.component |
+| Systolic blood pressure | `8478-0` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
+| Diastolic blood pressure | `8462-4` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
 | Mean blood pressure | `8478-0` | `mm[Hg]` | |
