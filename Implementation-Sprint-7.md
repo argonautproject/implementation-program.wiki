@@ -35,7 +35,7 @@ All vital sign `Observation`s must include the following `category`:
 
 | Vital | LOINC Code &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Units | Notes |
 |------|------------|-------|-------|
-| Vital Signs | `8716-3` | N/A | This is the top-level grouping structure for a set of vital signs. No .value in this one -- just `related` links to the Observations in this set (e.g. respiratory rate, heart rate, BP)|
+| Vital Signs | `8716-3` | N/A | This is the top-level grouping structure for a set of vital signs.  It has no `value`; instead, it just include `related` links (with `type`=`has-member`) to the Observations in this set (e.g. respiratory rate, heart rate, BP)|
 | Respiratory Rate | `9279-1` |`/min` | |
 | Heart rate | `8867-4` | `/min` | |
 | Oxygen saturation | `59408-5` | `%` | [LOINC has deprecated](http://s.details.loinc.org/LOINC/2710-2.html) the previous term (`2710-2) |
