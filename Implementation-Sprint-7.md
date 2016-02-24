@@ -1,0 +1,52 @@
+# Vital Signs
+
+Argonaut Implementation Sprint 6 begins support for vital signs. We want to ensure that vital signs are represented as individual resources, but also grouped explicitly into sets (e.g. heart rate, blood pressure, respiratory rate should be associated so they can be interpreted as a set).
+
+## Sprint 7 Instructions
+
+**Please sign up!**
+
+If you're working on a server, please complete the ["servers" tab of the Sprints Spreadsheet](https://docs.google.com/spreadsheets/d/17Tqtl_1iO-zhRfBHpQY7eU0kU_9oHvOx08CGDZIpKUc/edit#gid=0). **You'll need to update the `status` flag to indicate whether you've begun work (or completed work), so clients will know when to start testing.** You'll also share details about how a developer can obtain OAuth client credentials (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as user login credentials. You might consider simply sharing a set of fixed credentials in this spreadsheet, or else directing users to a web page where they can complete self-service registration. If absolutely necessary, you can ask developers to e-mail you directly.
+
+If you're working on a client, please complete the ["clients" tab of the Sprints Spreadsheet](https://docs.google.com/spreadsheets/d/17Tqtl_1iO-zhRfBHpQY7eU0kU_9oHvOx08CGDZIpKUc/edit#gid=1751978861). You'll also need to update the `status` flag to indicate whether you've begun work (or completed work).
+
+## Overview: FHIR API Calls
+
+For this sprint, EHRs should add support for:
+
+**`GET /Patient/{id}/Observation`** or **`GET /Observation?patient={id}`** Retrieve any Observations about a given Patient. 
+
+Our focus for Sprint 6 is on vital signs, which can be identified with codes in the table below. Note that it's possible to search for vital signs at the grouping level (via `?code=http://loinc.org|8716-3`) or at the individual level (e.g. heart rate via `?code=http://loinc.org|8867-4`).
+
+### Vital Sign Observations
+
+All vital sign `Observation`s must include the following `category`:
+
+```
+"category": {
+  "coding": [{
+    "system": http://hl7.org/fhir/observation-category",
+    "code": "vital-signs",
+    "display": "Vital Signs"}]
+}
+```
+
+... and must have `code`s (from `http://loinc.org`) and units according to the following table:
+
+| Vital | LOINC Code | Units | Notes |
+|------|------------|-------|-------|
+| Vital Signs | `8716-3` | N/A | This is the top-level grouping structure for a set of vital signs. No .value in this one -- just `related` links to the Observations in this set (e.g. respiratory rate, heart rate, BP)|
+| Respiratory Rate | `9279-1` |`/min` | |
+| Heart rate | `8867-4` | `/min` | |
+| Oxygen saturation | `59408-5` | `%` | [LOINC has deprecated](http://s.details.loinc.org/LOINC/2710-2.html) the previous term (`2710-2) |
+| Body temperature | `8310-5` | `Cel`, `[degF]` | |
+| Body height | `8302-2` | `cm`, `m`, `[in_us]`, `[in_i]` | |
+| Body length | `8306-3` | `cm`, `m`, `[in_us]`, `[in_i]` | Like height, but lying down|
+| Head circumference | `8287-5` | `cm`, `m`, `[in_us]`, `[in_i]` | |
+| Body weight | `3141-9` | `g`, `kg`, `[lb_av]`, `[oz_av]`| |
+| Body mass index | `39156-5` | `kg/m2` | |
+| Body surface area | `3140-1` | `m2` | |
+| Blood pressure systolic and diastolic | `55284-4` | `mm[Hg]` | This is a grouping structure. It has no `value` but contains two `component`s. |
+| Systolic blood pressure | `8478-0` | `mm[Hg]` | This lives in Observation.component |
+| Diastolic blood pressure | `8462-4` | `mm[Hg]` | This lives in Observation.component |
+| Mean blood pressure | `8478-0` | `mm[Hg]` | |
