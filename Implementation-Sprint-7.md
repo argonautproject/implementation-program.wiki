@@ -12,7 +12,7 @@ If you're working on a client, please complete the ["clients" tab of the Sprints
 
 ## Overview: FHIR API Calls
 
-For this sprint, EHRs should add support for:
+For this sprint, EHRs should build on Sprint 6's support for:
 
 **`GET /Patient/{id}/Observation`** or **`GET /Observation?patient={id}`** Retrieve any Observations about a given Patient. 
 
