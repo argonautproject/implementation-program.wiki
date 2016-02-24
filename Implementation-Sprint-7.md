@@ -50,3 +50,79 @@ All vital sign `Observation`s must include the following `category`:
 | Systolic blood pressure | `8478-0` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
 | Diastolic blood pressure | `8462-4` | `mm[Hg]` | This lives in `component` on a "systolic and diastolic" Observation|
 | Mean blood pressure | `8478-0` | `mm[Hg]` | |
+
+
+### Example of a blood pressure
+
+```
+{
+  "resourceType": "Observation",
+  "id": "691-bp",
+  "status": "final",
+  "category": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/observation-category",
+        "code": "vital-signs",
+        "display": "Vital Signs"
+      }
+    ],
+    "text": "Vital Signs"
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "55284-4",
+        "display": "Blood pressure systolic and diastolic"
+      }
+    ],
+    "text": "Blood pressure systolic and diastolic"
+  },
+  "subject": {
+    "reference": "Patient/1186747"
+  },
+  "encounter": {
+    "reference": "Encounter/691"
+  },
+  "effectiveDateTime": "1999-07-02",
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          }
+        ],
+        "text": "Systolic blood pressure"
+      },
+      "valueQuantity": {
+        "value": 109,
+        "unit": "mmHg",
+        "system": "http://unitsofmeasure.org",
+        "code": "mm[Hg]"
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8462-4",
+            "display": "Diastolic blood pressure"
+          }
+        ],
+        "text": "Diastolic blood pressure"
+      },
+      "valueQuantity": {
+        "value": 44,
+        "unit": "mmHg",
+        "system": "http://unitsofmeasure.org",
+        "code": "mm[Hg]"
+      }
+    }
+  ]
+}
+```
