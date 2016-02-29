@@ -6,7 +6,7 @@
 | Aug 24th - Sep 9th | [[Sprint 2|Implementation-Sprint-2]] (_Authorization with OAuth2)_ | [[Sprint 2|Implementation-Sprint-2]] |Sept 9th 4-5:30pm |
 | Sep 16th - Oct 23rd | [[Sprint 3|Implementation-Sprint-3]] (_Search for document)_ | [[Sprint 2|Implementation-Sprint-2]] |Oct 23rd 3:30-5pm 
 | _DSTU2 Cutover_
-| Nov 11th-Dec 2nd | [[Sprint 4|Implementation-Sprint-4]] | [[Sprint 3|Implementation-Sprint-3]] |Nov 6th 3:30-5pm |
+| Nov 11th-Dec 2nd | [[Sprint 4|Implementation-Sprint-4]] (_Medications, EHR launch with context)_| [[Sprint 3|Implementation-Sprint-3]] |Nov 6th 3:30-5pm |
 | Dec 2nd - Dec 22nd | [[Sprint 5|Implementation-Sprint-5]] | [[Sprint 4|Implementation-Sprint-4]] |Nov 30th 1:30-3pm |
 | Dec 22nd - Feb 5th | [[Sprint 6|Implementation-Sprint-6]] | [[Sprint 5|Implementation-Sprint-5]] |Feb 5th 12-1:00pm
 | Feb 5th - Feb 24th | [[Sprint 7|Implementation-Sprint-7]] (_Vital signs, smoking status)_ | [[Sprint 6|Implementation-Sprint-6]] |Feb 24th 2-3:00pm
