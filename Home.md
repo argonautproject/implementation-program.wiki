@@ -11,5 +11,5 @@
 | Dec 22nd - Feb 5th | [[Sprint 6|Implementation-Sprint-6]] _(Quantitative labs, Refresh tokens)_ | [[Sprint 5|Implementation-Sprint-5]] |Feb 5th 12-1:00pm
 | Feb 5th - Feb 24th | [[Sprint 7|Implementation-Sprint-7]] _(Vital signs)_ | [[Sprint 6|Implementation-Sprint-6]] |Feb 24th 2-3:00pm
 | _HIMSS Feb 29th - Mar 4th_ 
-| Feb 24th - Mar 18th | [[Sprint 7|Implementation-Sprint-7]] _(Vital signs)_ | [[Sprint 6|Implementation-Sprint-6]] | Mar 18th 1-2:00pm 
-| Mar 18th - April 1st | Sprint 8 _(Immunizations)_| [[Sprint 7|Implementation-Sprint-7]]|TBD
+| Feb 24th - ongoing| [[Sprint 7|Implementation-Sprint-7]] _(Vital signs)_ | [[Sprint 6|Implementation-Sprint-6]] | Mar 18th 1-2:00pm 
+| TBD | Sprint 8 _(Immunizations)_| [[Sprint 7|Implementation-Sprint-7]]|TBD
