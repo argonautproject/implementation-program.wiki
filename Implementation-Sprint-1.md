@@ -42,11 +42,12 @@ The following search parameters must be supported at a minimum:
  * `gender`
  * `birthdate`
 
-For details, [see here](http://argonautwiki.hl7.org/index.php?title=Patient).
+For full details, and examples see **[Argonaut Patient](http://argonautwiki.hl7.org/index.php?title=Patient)**.
 
 #### Notes
 
-Until publication of FHIR DSTU2 (~September), all **Argonaut Implementation efforts will use the [May 2015 DSTU2 Preview](http://hl7.org/fhir/2015May/index.html)**. We will not track the flurry of (mostly minor) changes leading up to the final publication of DSTU2, to avoid aiming at a moving target.
+**The Argonaut Implementation Program now uses FHIR DSTU2.**
+
 
 ### Overview: Authorization 
 
@@ -79,7 +80,7 @@ This access token will be in the form of an OAuth bearer token, and will be pres
 
  - [ ] A server has exposed valid FHIR Patient resources via `GET /Patient/{id}`. These resources should be valid according to the [DAF Patient profile](http://hl7.org/fhir/2015May/patient-daf.html), which includes extensions for race and ethnicity.
 
- - [ ] A server has exposed a Patient search endpoint  via `GET /Patient?[parameters]`, supporting at least the following search parameters: `name`,  `family`,  `given`, `identifier`, `gender`, and `birthdate`
+ - [ ] A server has exposed a Patient search endpoint  via `GET /Patient?[parameters]`, supporting at least the following search parameters: `name`,  `family`,  `given`, `identifier`, `gender`, and `birthdate` (minimum of 2 when using gender, family or given)
 
  - [ ] A server has ensured that every API request includes a valid Authorization token, supplied via:
 
