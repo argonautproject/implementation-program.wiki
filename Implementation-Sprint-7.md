@@ -18,6 +18,8 @@ For this sprint, EHRs should build on Sprint 6's support for:
 
 Our focus for Sprint 7 is on vital signs, which can be identified with codes in the table below. Note that it's possible to search for vital signs at the grouping level (that is, search for "all sets of vital signs" via `?code=http://loinc.org|8716-3`) or at the individual level (for example, search for "all heart rates" via `?code=http://loinc.org|8867-4`). It's also possible to find vital signs at all levels via `?category=http://hl7.org/fhir/observation-category|vital-signs`
 
+For full details, and examples see **[Argonaut Vital Signs](http://argonautwiki.hl7.org/index.php?title=Vital_Signs)**.
+
 ### Vital Sign Observations
 
 All vital sign Observations must include the following `category`:
