@@ -10,3 +10,5 @@
 | Sprint 5: [Assessment](http://argonautwiki.hl7.org/index.php?title=Assessment), [Health Concerns](http://argonautwiki.hl7.org/index.php?title=Health_Concerns)|8/20 - 9/27 |Tuesday 8/30 4-5PM ET|
 | Sprint 5: Review| 9/27 |Tuesday 9/27 4-5PM ET|
 
+
+For discussion and collaboration on either Argonaut-focused implementation activities or Argonaut-focused FHIR development please use the [Argonaut Project Google Group](https://groups.google.com/forum/?hl=en#!forum/argonaut-project) 
