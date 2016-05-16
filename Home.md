@@ -1,5 +1,5 @@
 
-## Welcome to the Argonaut Project Wiki!
+## Welcome to the Argonaut Project Implementation & Testing Wiki!
 
 | Sprint          | Dates| Check-in Meetings|
 | ---------------- | --------------------------------------- | --------------------------------------- |------------------------------------- |
