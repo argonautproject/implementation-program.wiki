@@ -10,5 +10,9 @@
 | Sprint 5: [Assessment](http://argonautwiki.hl7.org/index.php?title=Assessment), [Health Concerns](http://argonautwiki.hl7.org/index.php?title=Health_Concerns)|8/20 - 9/27 |Tuesday 8/30 4-5PM ET|
 | Sprint 5: Review| 9/27 |Tuesday 9/27 4-5PM ET|
 
+Please use the [sprint tracking google document spreadsheet](https://docs.google.com/spreadsheets/d/17Tqtl_1iO-zhRfBHpQY7eU0kU_9oHvOx08CGDZIpKUc/edit#gid=0). Please use the "Servers" and "Clients" tabs below to register
+your participation and to learn who else is taking part. Feel free to edit this spreadsheet directly, and to leave
+comments on particular sells (via Insert -> Comment,
+or Ctrl-Shift-M) to share questions, concerns, or ideas!
 
 For discussion and collaboration on either Argonaut-focused implementation activities or Argonaut-focused FHIR development please use the [Argonaut Project Google Group](https://groups.google.com/forum/?hl=en#!forum/argonaut-project) 
