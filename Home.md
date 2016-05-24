@@ -1,7 +1,7 @@
 
 ## Welcome to the Argonaut Project Implementation & Testing Wiki!
 
-| Sprint          | Dates| Check-in Meetings|
+| Sprint          | Dates    | Check-in Meetings|
 | ---------------- | --------------------------------------- | --------------------------------------- |------------------------------------- |
 | Sprint 1:   [Patient](http://argonautwiki.hl7.org/index.php?title=Patient), [Allergies](http://argonautwiki.hl7.org/index.php?title=Allergies), [Problems](http://argonautwiki.hl7.org/index.php?title=Problems)| 5/25 - 6/14 | Wednesday 5/25 3-4PM ET: [Meeting Registration](https://attendee.gotowebinar.com/register/6654948433553692164)
 | Sprint 2: [Vital signs](http://argonautwiki.hl7.org/index.php?title=Vital_Signs), [Labs](http://argonautwiki.hl7.org/index.php?title=Laboratory_Results), [Smoking](http://argonautwiki.hl7.org/index.php?title=Smoking_Status), [Care Team](http://argonautwiki.hl7.org/index.php?title=CareTeam)| 6/14 - 7/5 |Tuesday 6/14  4-5PM ET: [Meeting Registration](https://attendee.gotowebinar.com/register/8464219006315070212)|
