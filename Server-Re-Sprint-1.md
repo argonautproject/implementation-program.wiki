@@ -1,4 +1,5 @@
-|<nobr>5/25-6/14</nobr>| Wednesday 5/25 3-4PM ET: [Registration Link](https://attendee.gotowebinar.com/register/6654948433553692164)
+When: 5/25/2016 — 6/14/2016  
+Check-in call: Wednesday 5/25 3-4PM ET: [Registration Link](https://attendee.gotowebinar.com/register/6654948433553692164)
 
 # What's a "Re-Sprint"?
 
@@ -8,7 +9,7 @@ Since the Argonaut Implementation Program began in 2015, we've come a long way. 
 2. Help existing Argonaut implementers come up to speed
 3. Provide an easy on-ramp for new Argonaut implementers 
 
-# Each Re-Sprint will follow a common format
+# Each Re-Sprint follows a common format
 
 ### Sign up
 
@@ -31,6 +32,8 @@ While we won't break down the OAuth objectives sprint-by-sprint, the expectation
 apps in an EHR or portal.
 
 4. **Single Sign-on**. Using the OAuth2-based OpenID Connect framework for single sign-on, your authorization server can "vouch for" a user's identity. This helps ensure that users don't need to create a new account, with new credentials, for every app they use. This approach to SSO can be used with either of SMART's launch flows.
+
+---
 
 # Re-Sprint 1 Details: Patient, Allergies, Problems & Health Concerns
 
