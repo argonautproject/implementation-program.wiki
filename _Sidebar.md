@@ -1,3 +1,4 @@
+[[Re-Sprint Format]]  
 [Re-Sprint 1](https://github.com/argonautproject/implementation-program/wiki/Server-Re-Sprint-1)  
 [Re-Sprint 2](https://github.com/argonautproject/implementation-program/wiki/Server-Re-Sprint-2) (TBD)  
 [Re-Sprint 3](https://github.com/argonautproject/implementation-program/wiki/Server-Re-Sprint-3) (TBD)  
