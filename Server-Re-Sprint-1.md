@@ -1,5 +1,5 @@
-### When: 5/25/2016 — 6/14/2016  
-### Check-in call: Wednesday 5/25 3-4PM ET
+#### When: 5/25/2016 — 6/14/2016  
+Check-in call: Wednesday 5/25 3-4PM ET  
 [Registration Link](https://attendee.gotowebinar.com/register/6654948433553692164)
 
 ## Background
