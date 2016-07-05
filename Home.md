@@ -1,7 +1,8 @@
 
 ## Welcome to the Argonaut Project Implementation & Testing Wiki!
+The Argonaut Project is open to all. The testing and implementation program makes available testing resources, a reference implementation, a testing community, and access to subject matter experts to facilitate accelerated development and adoption. 
 
-| Re-Sprint          | Dates        | Check-in Meetings|
+| Testing Sprint          | Dates        | Check-in Meetings|
 | ---------------- | --------------------------------------- | --------------------------------------- |------------------------------------- |
 |<div>**[[Server Re-Sprint 1]]**:  </div> Patient, Allergies, Problems & Health Concerns| <nobr>5/25-6/14</nobr> | Wednesday 5/25 3-4PM ET: [Registration Link](https://attendee.gotowebinar.com/register/6654948433553692164)
 |<div>**[[Server Re-Sprint 2]]**:  </div>  Vital signs, Labs, Smoking Status, Care Team| 6/14-7/5 |Tuesday 6/14  4-5PM ET: [Registration Link](https://attendee.gotowebinar.com/register/8464219006315070212)|
