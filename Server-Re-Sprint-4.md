@@ -11,5 +11,6 @@ Check-in call: Tuesday 8/2, 4-5PM ET
 
 In Re-Sprint 4, we'll get up to speed on Argonaut's updated implementation guidance for:
 
+Procedures and Plan of treatment
 
 Please follow these links to learn what's expected for each data type.
