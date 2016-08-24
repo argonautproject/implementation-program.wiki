@@ -2,14 +2,13 @@
 ## Welcome to the Argonaut Project Implementation & Testing Wiki!
 The Argonaut Project is open to all. The testing and implementation program makes available testing resources, a reference implementation, a testing community, and access to subject matter experts to facilitate accelerated development and adoption. 
 
-| Testing Sprint          | Dates        | Check-in Meetings|
+| Testing Sprint          | Dates        | 
 | ---------------- | --------------------------------------- | --------------------------------------- |------------------------------------- |
-|<div>**[[Server Re-Sprint 1]]**:  </div> Patient, Allergies, Problems & Health Concerns| <nobr>5/25-6/14</nobr> | Wednesday 5/25 3-4PM ET: [Registration Link](https://attendee.gotowebinar.com/register/6654948433553692164)
-|<div>**[[Server Re-Sprint 2]]**:  </div>  Vital signs, Labs, Smoking Status, Care Team| 6/14-7/5 |Tuesday 6/14  4-5PM ET: [Registration Link](https://attendee.gotowebinar.com/register/8464219006315070212)|
-|<div>**[[Server Re-Sprint 3]]**: </div>  Medications, Immunizations, Goals, UDI| 7/5-8/2 |Tuesday 7/5  4-5PM ET: [Registration Link](https://attendee.gotowebinar.com/register/8488166369568117252)|
-| <div> Server Re-Sprint 4:  </div>  [Procedures](http://argonautwiki.hl7.org/index.php?title=Procedures), [Plan of treatment](http://argonautwiki.hl7.org/index.php?title=Plan_of_Treatment&action=edit&redlink=1)| 8/2-8/30 |Tuesday 8/2  4-5PM ET: [Registration Link ](https://attendee.gotowebinar.com/register/6322501197291243268) |
-| <div> Server Re-Sprint 5:  </div>  [Assessment](http://argonautwiki.hl7.org/index.php?title=Assessment)|8/30-9/27 |Tuesday 8/30 4-5PM ET: [Registration Link](https://attendee.gotowebinar.com/register/6217571504117780996)|
-| <div> Server Sprint 6:  </div>  Review| 9/27 |Tuesday 9/27 4-5PM ET: [Registration Link](https://attendee.gotowebinar.com/register/4076347375814734340)|
+|<div>**[[Server Re-Sprint 1]]**:  </div> Patient, Allergies, Problems & Health Concerns| <nobr>5/25-6/14</nobr> | 
+|<div>**[[Server Re-Sprint 2]]**:  </div>  Vital signs, Labs, Smoking Status, Care Team| 6/14-7/5 |
+|<div>**[[Server Re-Sprint 3]]**: </div>  Medications, Immunizations, Goals, UDI| 7/5-8/2 |
+| <div> Server Re-Sprint 4:  </div>  [Procedures](http://argonautwiki.hl7.org/index.php?title=Procedures), [Plan of treatment](http://argonautwiki.hl7.org/index.php?title=Plan_of_Treatment&action=edit&redlink=1)| 8/2-8/30 | |
+| <div> Server Re-Sprint 5:  </div>  [Assessment](http://argonautwiki.hl7.org/index.php?title=Assessment)|8/30-9/27 |
 
 Please use the "Servers" and "Clients" tabs on the [sprint tracking google document spreadsheet](https://docs.google.com/spreadsheets/d/17Tqtl_1iO-zhRfBHpQY7eU0kU_9oHvOx08CGDZIpKUc/edit#gid=0) to register
 your participation and to learn who else is taking part. Feel free to edit this spreadsheet directly, and to leave
